@@ -1,0 +1,6 @@
+baseURL = 'https://jessebailey12024.github.io/'
+title = 'Jesse Bailey'
+
+[params]
+  github = 'https://github.com/jessebailey12024'
+  email = 'jessebailey12024@gmail.com'

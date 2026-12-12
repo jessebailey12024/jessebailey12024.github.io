@@ -1,0 +1,4 @@
+# Rename this file to .gitignore in the yourusername.github.io repository
+public/
+resources/
+.hugo_build.lock
