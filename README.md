@@ -1,7 +1,7 @@
 # presentation: Hugo Source
 
 This folder is the Hugo source of my documentation and portfolio site for the Library API. To publish it, copy the
-**contents** of this folder into the **root** of my `yourusername.github.io` repository (so `hugo.toml` and
+**contents** of this folder into the **root** of my `jessebailey12024.github.io` repository (so `hugo.toml` and
 `.github/workflows/hugo.yml` are at that repository's root). In my Canvas ZIP the files keep their names **without
 leading dots** (`github/`, `gitignore`); they are renamed to `.github/` and `.gitignore` only in that repository.
 
@@ -17,8 +17,6 @@ leading dots** (`github/`, `gitignore`); they are renamed to `.github/` and `.gi
 | `github/workflows/hugo.yml` | GitHub Actions workflow that builds with `hugo --minify` and deploys to Pages |
 | `gitignore` | Ignore file for the GitHub repository |
 
-TODO: name which course files (`2_Hugo/my-portfolio/layouts/`, `static/css/`, and the Module 3 `hugo.yml` and `gitignore`)
-these were adapted from, and cite them in the project `README.md`.
 
 ## Build and Preview (from this folder)
 
