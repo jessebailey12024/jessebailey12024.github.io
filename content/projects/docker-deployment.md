@@ -52,7 +52,7 @@ docker compose ps
 curl http://localhost:8000/api/books
 ```
 
-![Running containers and an API response](/images/docker-ps.png)
+![Running containers and an API response](/static/images/docker-ps.png)
 
 ## Stop and Reset
 
